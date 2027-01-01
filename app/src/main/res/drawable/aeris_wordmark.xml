@@ -1,0 +1,26 @@
+<!-- Original Stillflux / Aeris wordmark, drawn as scalable letterforms. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="94dp" android:height="30dp"
+    android:viewportWidth="146" android:viewportHeight="47">
+    <!-- A: open triangular form with a rising, wind-inspired crossbar. -->
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="5.4"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M5.5,40.5 L21.5,5.5 L37.5,40.5 M12,30.4 Q21.3,28.3 30.6,24.8" />
+    <!-- e: an open aperture and rounded bowl. -->
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="5.4"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M44.6,27.5 H70 C70,19 64.6,13.8 57.4,13.8 C49,13.8 43.2,20 43.2,27.5 C43.2,35.3 49.4,41 57.8,41 C62.7,41 66.2,39.4 69,36.4" />
+    <!-- r: a short curved shoulder. -->
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="5.4"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M80,40.5 V15.5 M80,24 C80.6,17.4 85.1,13.8 92,13.8" />
+    <!-- i: the small diamond is Aeris' own celestial signature. -->
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="5.4"
+        android:strokeLineCap="round" android:pathData="M102,17 V40.5" />
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M102,3 L106.6,7.6 L102,12.2 L97.4,7.6 Z" />
+    <!-- s: soft, low-contrast curves. -->
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="5.4"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M139,18.3 C135.3,15.1 130.9,13.8 125.5,13.8 C118,13.8 114,17.1 114,21.4 C114,25.6 118.4,27.5 126,28.5 C133.6,29.6 138.9,31.1 138.9,35.4 C138.9,39.8 133.8,41.2 126.9,41.2 C121.3,41.2 116.4,39.3 113.4,36" />
+</vector>

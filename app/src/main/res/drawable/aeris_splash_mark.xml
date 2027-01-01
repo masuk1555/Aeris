@@ -1,0 +1,11 @@
+<!-- Android 12+ native splash without an icon background: 288dp canvas,
+     matching the adaptive icon art and safe area. No artificial timer. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="288dp" android:height="288dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:strokeColor="@color/aeris_splash_ink" android:strokeWidth="6.2"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M33,74 L54,28 L75,74 M39.5,60 Q50.8,57.9 66.3,54.5" />
+    <path android:fillColor="@color/aeris_splash_accent"
+        android:pathData="M74,29 L79,34 L74,39 L69,34 Z" />
+</vector>

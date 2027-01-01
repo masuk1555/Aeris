@@ -1,0 +1,184 @@
+Aeris — third-party Android library credits
+
+The resolved release classpath includes AndroidX, Jetpack Compose,
+WorkManager, Room, Kotlin, Kotlin coroutines and serialization, JetBrains
+Java annotations, Guava ListenableFuture and JSpecify. Their primary project
+licence is Apache License 2.0; see Apache 2.0 License in these notices.
+Aeris's MIT licence does not alter their licences.
+
+AndroidX and Jetpack
+Copyright The Android Open Source Project and respective contributors.
+https://github.com/androidx/androidx
+https://developer.android.com/jetpack/androidx
+
+Additional credits for code embedded in Compose (retained conservatively):
+- Compose runtime includes adapted kotlinx.collections.immutable code,
+  copyright 2016-2019 and 2016-2020 JetBrains s.r.o.
+- Compose UI graphics FastFloatParser is adapted from fast_float,
+  copyright (c) 2021 The fast_float authors. Apache-2.0 is an available
+  licence for the original implementation and is the licence identified
+  in the AndroidX adaptation. See the shared Apache 2.0 licence.
+  https://github.com/fastfloat/fast_float
+  https://android.googlesource.com/platform/frameworks/support/+/8b0716840993d2880294819fdd2b855eac43c192/compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/vector/FastFloatParser.kt
+
+Kotlin
+Copyright 2010-2025 JetBrains s.r.o. and Kotlin Programming Language contributors.
+https://github.com/JetBrains/kotlin
+https://github.com/JetBrains/kotlin/tree/v2.2.20/license
+
+Kotlin coroutines and serialization
+Copyright JetBrains s.r.o. and Kotlin Programming Language contributors.
+Coroutines 1.9.0: see the unmodified Kotlinx_coroutines_1.9.0_NOTICE.txt
+and Kotlinx_coroutines_1.9.0_License.txt in these offline notices.
+https://github.com/Kotlin/kotlinx.coroutines/tree/1.9.0/license
+Serialization 1.7.3: see the shared Apache 2.0 licence; source headers
+identify JetBrains s.r.o. as copyright holder (2017–2023).
+https://github.com/Kotlin/kotlinx.coroutines
+https://github.com/Kotlin/kotlinx.serialization
+
+JetBrains Java Annotations
+Copyright JetBrains s.r.o. and contributors.
+https://github.com/JetBrains/java-annotations
+
+Guava ListenableFuture
+Copyright The Guava Authors and contributors.
+https://github.com/google/guava
+https://central.sonatype.com/artifact/com.google.guava/listenablefuture/1.0
+
+JSpecify annotations
+Copyright The JSpecify Authors.
+https://github.com/jspecify/jspecify
+
+Kotlin standard library includes code derived from other projects. These
+additional credits are included to preserve attributions conservatively:
+- GWT collections: copyright 2007-2008 Google Inc. (Apache-2.0).
+- Guava unsigned-long code: copyright 2011 The Guava Authors (Apache-2.0).
+- ThreeTenBP time code: copyright (c) 2007-present, Stephen Colebourne &
+  Michael Nascimento Santos (BSD-3-Clause); see ThreeTenBP licence.
+- Boost special math code: copyright Eric Ford & Hubert Holin 2001
+  (Boost Software License 1.0); see Boost licence.
+Source: https://github.com/JetBrains/kotlin/blob/v2.2.20/license/README.md
+https://github.com/ThreeTen/threetenbp
+https://www.boost.org/
+
+These credits supplement, not replace, original applicable NOTICE files and
+other copyright statements. No endorsement or upstream support is implied.
+
+Resolved release dependency inventory
+  androidx.activity:activity:1.13.1
+  androidx.activity:activity-compose:1.13.1
+  androidx.activity:activity-ktx:1.13.1
+  androidx.annotation:annotation:1.10.0
+  androidx.annotation:annotation-experimental:1.4.1
+  androidx.annotation:annotation-jvm:1.10.0
+  androidx.arch.core:core-common:2.2.0
+  androidx.arch.core:core-runtime:2.2.0
+  androidx.autofill:autofill:1.0.0
+  androidx.collection:collection:1.5.0
+  androidx.collection:collection-jvm:1.5.0
+  androidx.collection:collection-ktx:1.5.0
+  androidx.compose.animation:animation:1.10.4
+  androidx.compose.animation:animation-android:1.10.4
+  androidx.compose.animation:animation-core:1.10.4
+  androidx.compose.animation:animation-core-android:1.10.4
+  androidx.compose.foundation:foundation:1.10.4
+  androidx.compose.foundation:foundation-android:1.10.4
+  androidx.compose.foundation:foundation-layout:1.10.4
+  androidx.compose.foundation:foundation-layout-android:1.10.4
+  androidx.compose.material3:material3:1.4.0
+  androidx.compose.material3:material3-android:1.4.0
+  androidx.compose.material:material-ripple:1.10.4
+  androidx.compose.material:material-ripple-android:1.10.4
+  androidx.compose.runtime:runtime:1.11.0
+  androidx.compose.runtime:runtime-android:1.11.0
+  androidx.compose.runtime:runtime-annotation:1.11.0
+  androidx.compose.runtime:runtime-annotation-android:1.11.0
+  androidx.compose.runtime:runtime-retain:1.11.0
+  androidx.compose.runtime:runtime-retain-android:1.11.0
+  androidx.compose.runtime:runtime-saveable:1.11.0
+  androidx.compose.runtime:runtime-saveable-android:1.11.0
+  androidx.compose.ui:ui:1.10.4
+  androidx.compose.ui:ui-android:1.10.4
+  androidx.compose.ui:ui-geometry:1.10.4
+  androidx.compose.ui:ui-geometry-android:1.10.4
+  androidx.compose.ui:ui-graphics:1.10.4
+  androidx.compose.ui:ui-graphics-android:1.10.4
+  androidx.compose.ui:ui-text:1.10.4
+  androidx.compose.ui:ui-text-android:1.10.4
+  androidx.compose.ui:ui-tooling-preview:1.10.4
+  androidx.compose.ui:ui-tooling-preview-android:1.10.4
+  androidx.compose.ui:ui-unit:1.10.4
+  androidx.compose.ui:ui-unit-android:1.10.4
+  androidx.compose.ui:ui-util:1.10.4
+  androidx.compose.ui:ui-util-android:1.10.4
+  androidx.compose:compose-bom:2026.02.01 (BOM; version metadata)
+  androidx.concurrent:concurrent-futures:1.1.0
+  androidx.core:core:1.20.0
+  androidx.core:core-ktx:1.20.0
+  androidx.core:core-viewtree:1.0.0
+  androidx.customview:customview-poolingcontainer:1.0.0
+  androidx.documentfile:documentfile:1.0.0
+  androidx.dynamicanimation:dynamicanimation:1.0.0
+  androidx.emoji2:emoji2:1.4.0
+  androidx.graphics:graphics-path:1.0.1
+  androidx.interpolator:interpolator:1.0.0
+  androidx.legacy:legacy-support-core-utils:1.0.0
+  androidx.lifecycle:lifecycle-common:2.11.1
+  androidx.lifecycle:lifecycle-common-java8:2.11.1
+  androidx.lifecycle:lifecycle-common-jvm:2.11.1
+  androidx.lifecycle:lifecycle-livedata:2.11.1
+  androidx.lifecycle:lifecycle-livedata-core:2.11.1
+  androidx.lifecycle:lifecycle-livedata-core-ktx:2.11.1
+  androidx.lifecycle:lifecycle-process:2.11.1
+  androidx.lifecycle:lifecycle-runtime:2.11.1
+  androidx.lifecycle:lifecycle-runtime-android:2.11.1
+  androidx.lifecycle:lifecycle-runtime-compose:2.11.1
+  androidx.lifecycle:lifecycle-runtime-compose-android:2.11.1
+  androidx.lifecycle:lifecycle-runtime-ktx:2.11.1
+  androidx.lifecycle:lifecycle-runtime-ktx-android:2.11.1
+  androidx.lifecycle:lifecycle-service:2.11.1
+  androidx.lifecycle:lifecycle-viewmodel:2.11.1
+  androidx.lifecycle:lifecycle-viewmodel-android:2.11.1
+  androidx.lifecycle:lifecycle-viewmodel-ktx:2.11.1
+  androidx.lifecycle:lifecycle-viewmodel-savedstate:2.11.1
+  androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.11.1
+  androidx.loader:loader:1.0.0
+  androidx.localbroadcastmanager:localbroadcastmanager:1.0.0
+  androidx.navigationevent:navigationevent:1.0.0
+  androidx.navigationevent:navigationevent-android:1.0.0
+  androidx.navigationevent:navigationevent-compose:1.0.0
+  androidx.navigationevent:navigationevent-compose-android:1.0.0
+  androidx.print:print:1.0.0
+  androidx.profileinstaller:profileinstaller:1.4.0
+  androidx.room:room-common:2.5.0
+  androidx.room:room-ktx:2.5.0
+  androidx.room:room-runtime:2.5.0
+  androidx.savedstate:savedstate:1.4.0
+  androidx.savedstate:savedstate-android:1.4.0
+  androidx.savedstate:savedstate-compose:1.4.0
+  androidx.savedstate:savedstate-compose-android:1.4.0
+  androidx.savedstate:savedstate-ktx:1.4.0
+  androidx.sqlite:sqlite:2.3.0
+  androidx.sqlite:sqlite-framework:2.3.0
+  androidx.startup:startup-runtime:1.1.1
+  androidx.tracing:tracing:1.2.0
+  androidx.transition:transition:1.6.0
+  androidx.versionedparcelable:versionedparcelable:1.1.1
+  androidx.window:window:1.5.0
+  androidx.window:window-core:1.5.0
+  androidx.window:window-core-android:1.5.0
+  androidx.work:work-runtime:2.9.1
+  androidx.work:work-runtime-ktx:2.9.1
+  com.google.guava:listenablefuture:1.0
+  org.jetbrains.kotlin:kotlin-stdlib:2.2.20
+  org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.8.0
+  org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.8.0
+  org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0
+  org.jetbrains.kotlinx:kotlinx-coroutines-bom:1.9.0 (BOM; version metadata)
+  org.jetbrains.kotlinx:kotlinx-coroutines-core:1.9.0
+  org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.9.0
+  org.jetbrains.kotlinx:kotlinx-serialization-bom:1.7.3 (BOM; version metadata)
+  org.jetbrains.kotlinx:kotlinx-serialization-core:1.7.3
+  org.jetbrains.kotlinx:kotlinx-serialization-core-jvm:1.7.3
+  org.jetbrains:annotations:23.0.0
+  org.jspecify:jspecify:1.0.0

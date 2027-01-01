@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="64dp" android:height="64dp"
+    android:viewportWidth="64" android:viewportHeight="64">
+    <!-- Derived from Aeris's original WeatherGlyph drawing, at a 64-unit viewport. -->
+    <path android:pathData="M59.5968,21.76 A17.9968,17.9968 0,1 1,23.6032,21.76 A17.9968,17.9968 0,1 1,59.5968,21.76 Z" android:fillColor="#2BFFD990" />
+    <path android:pathData="M56.0704,21.76 L59.5968,21.76" android:fillColor="#00000000" android:strokeColor="#FFEFAE52" android:strokeWidth="2.752" android:strokeLineCap="round" />
+    <path android:pathData="M51.83212,31.99212 L54.32566,34.48566" android:fillColor="#00000000" android:strokeColor="#FFEFAE52" android:strokeWidth="2.752" android:strokeLineCap="round" />
+    <path android:pathData="M41.6,36.2304 L41.6,39.7568" android:fillColor="#00000000" android:strokeColor="#FFEFAE52" android:strokeWidth="2.752" android:strokeLineCap="round" />
+    <path android:pathData="M31.36788,31.99212 L28.87434,34.48566" android:fillColor="#00000000" android:strokeColor="#FFEFAE52" android:strokeWidth="2.752" android:strokeLineCap="round" />
+    <path android:pathData="M27.1296,21.76 L23.6032,21.76" android:fillColor="#00000000" android:strokeColor="#FFEFAE52" android:strokeWidth="2.752" android:strokeLineCap="round" />
+    <path android:pathData="M31.36788,11.52788 L28.87434,9.03434" android:fillColor="#00000000" android:strokeColor="#FFEFAE52" android:strokeWidth="2.752" android:strokeLineCap="round" />
+    <path android:pathData="M41.6,7.2896 L41.6,3.7632" android:fillColor="#00000000" android:strokeColor="#FFEFAE52" android:strokeWidth="2.752" android:strokeLineCap="round" />
+    <path android:pathData="M51.83212,11.52788 L54.32566,9.03434" android:fillColor="#00000000" android:strokeColor="#FFEFAE52" android:strokeWidth="2.752" android:strokeLineCap="round" />
+    <path android:pathData="M53.76,21.76 A12.16,12.16 0,1 1,29.44,21.76 A12.16,12.16 0,1 1,53.76,21.76 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="29.44" android:startY="9.6"
+                android:endX="53.76" android:endY="33.92"
+                android:startColor="#FFFFD990" android:endColor="#FFEFAE52" />
+        </aapt:attr>
+    </path>
+    <path android:pathData="M17.28,51.2 C3.84,51.2 3.84,34.56 14.08,32 C16,21.12 33.92,18.56 41.6,32.64 C55.68,28.8 61.44,42.24 52.48,51.2 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="0" android:startY="21.12"
+                android:endX="0" android:endY="51.2"
+                android:startColor="#FFDAECF5" android:endColor="#FF84ACC1" />
+        </aapt:attr>
+    </path>
+</vector>

@@ -1,0 +1,5 @@
+<resources>
+    <color name="aeris_splash_background">#E6F0F7</color>
+    <color name="aeris_splash_ink">#17374D</color>
+    <color name="aeris_splash_accent">#96652A</color>
+</resources>

@@ -1,0 +1,42 @@
+# Gradle / Android Studio
+.gradle/
+.kotlin/
+**/build/
+.idea/
+*.iml
+local.properties
+/captures/
+.externalNativeBuild/
+.cxx/
+.DS_Store
+
+# Local signing and credentials
+key.properties
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+
+# Builds, local reports and release staging folders
+*.apk
+*.aab
+*.apks
+*.hprof
+*.log
+release-dependencies.txt
+Release_Checks/
+Play_Store/
+
+# Prevent accidentally committing full-project/backup archives.
+*.zip
+!third_party/tex-gyre/tex-gyre.zip
+!third_party/dependencies/upstream-evidence/Aeris_upstream_licence_evidence.zip
+
+# Accidental file found during the pre-publication review.
+/e of Aeris v1.0.0*

@@ -1,0 +1,22 @@
+Aeris by Stillflux
+Last updated: 31 December 2026
+
+This policy explains how Aeris (com.stillflux.aeris) handles your data.
+
+Location and city search
+Location permission is optional. You can search for and save cities without granting it. When you request device location, Aeris uses Android location services. The public app asks for approximate foreground location access only. Device coordinates are rounded to two decimal places before Aeris saves them or sends them for forecasts and area naming; rounded coordinates may still identify a small area.
+
+If you enable Follow, Aeris checks for movement only while the Current location page is active in the foreground. Aeris does not request background device location. The latest saved area remains available until you forget or replace it.
+
+Network requests
+Aeris sends coordinates for the requested city or saved device area to Open-Meteo to obtain weather and air quality forecasts. Search terms, such as a city or postcode, are sent to Open-Meteo's geocoding service, which uses GeoNames data. Android's geocoder may process rounded device coordinates to resolve an area name. These services are operated separately from Stillflux. They may receive network information, including your IP address, and process requests according to their own policies. Open-Meteo's free-service privacy terms state that technical server logs can contain coordinates and are deleted after 90 days. Those records are controlled by Open-Meteo, not Stillflux.
+
+Local storage
+Aeris has no Stillflux account, advertising, analytics tracker or Stillflux-operated forecast server. The app stores saved places, the last confirmed or followed area, cached forecasts, settings and widget configuration in Android's private app storage. Recent city searches are cached only in memory; entries may remain until evicted or the app process ends. Widgets may contact Open-Meteo in the background using their saved location; they do not acquire a new device location.
+
+Aeris requests encrypted HTTPS connections for its weather and search API calls. Standard Android app backup and device-transfer rules are configured to exclude Aeris app data. Your device or operating system may have separate data-handling practices.
+
+Your choices and data retention
+Saved places and their forecasts stay on your device until removed or overwritten. Settings → Privacy & data → Forget current area stops automatic following, removes the stored device area and its cached forecasts, and leaves your manually saved cities intact. It does not revoke Android permissions or retract requests already sent. You can revoke access in Android Settings → Apps → Aeris → Permissions. Revoking access alone leaves the last saved area available; use Forget current area to remove it. Remove individual saved cities from Locations, or clear Aeris's app storage in Android Settings to remove all local app data. Clearing app data or uninstalling may require setting up widgets again.
+
+We do not sell your information. Aeris cannot erase information independently held by external service providers. Consult their terms and privacy policies for their retention and deletion practices.

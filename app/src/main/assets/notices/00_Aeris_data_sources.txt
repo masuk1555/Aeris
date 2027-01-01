@@ -1,0 +1,19 @@
+Aeris by Stillflux
+
+Weather forecasts: Open-Meteo
+https://open-meteo.com/
+Open-Meteo data licence: CC BY 4.0
+https://open-meteo.com/en/license
+https://creativecommons.org/licenses/by/4.0/
+Values are formatted, converted and summarised by Aeris.
+
+Air quality forecasts: Copernicus Atmosphere Monitoring Service (CAMS ENSEMBLE), via Open-Meteo
+https://open-meteo.com/en/docs/air-quality-api
+
+City search: GeoNames via Open-Meteo
+https://www.geonames.org/
+https://open-meteo.com/en/docs/geocoding-api
+
+Area naming: Android platform Geocoder (service depends on the device).
+The Moon phase is a schematic astronomical estimate.
+Forecasts are not official warnings.

@@ -1,0 +1,127 @@
+<?xml version='1.0' encoding='utf-8'?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@android:id/background" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/aw_background" android:clipToOutline="true">
+    <ImageView android:id="@+id/aw_surface" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/aw_atmo_clear_light" android:scaleType="fitXY" android:importantForAccessibility="no" android:clickable="false" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="8dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="32dp" android:orientation="horizontal" android:gravity="center_vertical">
+            <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:gravity="center_vertical">
+                <FrameLayout android:layout_width="match_parent" android:layout_height="18dp">
+                    <ImageView android:id="@+id/aw_city" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="start|center_vertical" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+                <FrameLayout android:layout_width="match_parent" android:layout_height="14dp">
+                    <ImageView android:id="@+id/aw_daily_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="start|center_vertical" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+            </LinearLayout>
+            <ImageView android:id="@+id/aw_refresh" android:layout_width="44dp" android:layout_height="match_parent" android:src="@drawable/aw_refresh" android:scaleType="fitCenter" android:paddingHorizontal="12dp" android:paddingVertical="7dp" android:contentDescription="Refresh weather" android:background="?android:attr/selectableItemBackgroundBorderless" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="horizontal" android:gravity="center_vertical">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:paddingHorizontal="1dp">
+                <FrameLayout android:layout_width="match_parent" android:layout_height="15dp">
+                    <ImageView android:id="@+id/aw_daily_day1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+                <ImageView android:id="@+id/aw_daily_icon1" android:layout_width="22dp" android:layout_height="22dp" android:src="@drawable/aw_unavailable" android:scaleType="fitCenter" android:contentDescription="Forecast condition" />
+                <FrameLayout android:layout_width="match_parent" android:layout_height="16dp">
+                    <ImageView android:id="@+id/aw_daily_high1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+                <FrameLayout android:layout_width="match_parent" android:layout_height="15dp">
+                    <ImageView android:id="@+id/aw_daily_low1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+                <FrameLayout android:layout_width="match_parent" android:layout_height="12dp">
+                    <ImageView android:id="@+id/aw_daily_rain1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:paddingHorizontal="1dp">
+                <FrameLayout android:layout_width="match_parent" android:layout_height="15dp">
+                    <ImageView android:id="@+id/aw_daily_day2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+                <ImageView android:id="@+id/aw_daily_icon2" android:layout_width="22dp" android:layout_height="22dp" android:src="@drawable/aw_unavailable" android:scaleType="fitCenter" android:contentDescription="Forecast condition" />
+                <FrameLayout android:layout_width="match_parent" android:layout_height="16dp">
+                    <ImageView android:id="@+id/aw_daily_high2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+                <FrameLayout android:layout_width="match_parent" android:layout_height="15dp">
+                    <ImageView android:id="@+id/aw_daily_low2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+                <FrameLayout android:layout_width="match_parent" android:layout_height="12dp">
+                    <ImageView android:id="@+id/aw_daily_rain2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:paddingHorizontal="1dp">
+                <FrameLayout android:layout_width="match_parent" android:layout_height="15dp">
+                    <ImageView android:id="@+id/aw_daily_day3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+                <ImageView android:id="@+id/aw_daily_icon3" android:layout_width="22dp" android:layout_height="22dp" android:src="@drawable/aw_unavailable" android:scaleType="fitCenter" android:contentDescription="Forecast condition" />
+                <FrameLayout android:layout_width="match_parent" android:layout_height="16dp">
+                    <ImageView android:id="@+id/aw_daily_high3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+                <FrameLayout android:layout_width="match_parent" android:layout_height="15dp">
+                    <ImageView android:id="@+id/aw_daily_low3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+                <FrameLayout android:layout_width="match_parent" android:layout_height="12dp">
+                    <ImageView android:id="@+id/aw_daily_rain3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:paddingHorizontal="1dp">
+                <FrameLayout android:layout_width="match_parent" android:layout_height="15dp">
+                    <ImageView android:id="@+id/aw_daily_day4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+                <ImageView android:id="@+id/aw_daily_icon4" android:layout_width="22dp" android:layout_height="22dp" android:src="@drawable/aw_unavailable" android:scaleType="fitCenter" android:contentDescription="Forecast condition" />
+                <FrameLayout android:layout_width="match_parent" android:layout_height="16dp">
+                    <ImageView android:id="@+id/aw_daily_high4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+                <FrameLayout android:layout_width="match_parent" android:layout_height="15dp">
+                    <ImageView android:id="@+id/aw_daily_low4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+                <FrameLayout android:layout_width="match_parent" android:layout_height="12dp">
+                    <ImageView android:id="@+id/aw_daily_rain4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:paddingHorizontal="1dp">
+                <FrameLayout android:layout_width="match_parent" android:layout_height="15dp">
+                    <ImageView android:id="@+id/aw_daily_day5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+                <ImageView android:id="@+id/aw_daily_icon5" android:layout_width="22dp" android:layout_height="22dp" android:src="@drawable/aw_unavailable" android:scaleType="fitCenter" android:contentDescription="Forecast condition" />
+                <FrameLayout android:layout_width="match_parent" android:layout_height="16dp">
+                    <ImageView android:id="@+id/aw_daily_high5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+                <FrameLayout android:layout_width="match_parent" android:layout_height="15dp">
+                    <ImageView android:id="@+id/aw_daily_low5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+                <FrameLayout android:layout_width="match_parent" android:layout_height="12dp">
+                    <ImageView android:id="@+id/aw_daily_rain5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:paddingHorizontal="1dp">
+                <FrameLayout android:layout_width="match_parent" android:layout_height="15dp">
+                    <ImageView android:id="@+id/aw_daily_day6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+                <ImageView android:id="@+id/aw_daily_icon6" android:layout_width="22dp" android:layout_height="22dp" android:src="@drawable/aw_unavailable" android:scaleType="fitCenter" android:contentDescription="Forecast condition" />
+                <FrameLayout android:layout_width="match_parent" android:layout_height="16dp">
+                    <ImageView android:id="@+id/aw_daily_high6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+                <FrameLayout android:layout_width="match_parent" android:layout_height="15dp">
+                    <ImageView android:id="@+id/aw_daily_low6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+                <FrameLayout android:layout_width="match_parent" android:layout_height="12dp">
+                    <ImageView android:id="@+id/aw_daily_rain6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:paddingHorizontal="1dp">
+                <FrameLayout android:layout_width="match_parent" android:layout_height="15dp">
+                    <ImageView android:id="@+id/aw_daily_day7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+                <ImageView android:id="@+id/aw_daily_icon7" android:layout_width="22dp" android:layout_height="22dp" android:src="@drawable/aw_unavailable" android:scaleType="fitCenter" android:contentDescription="Forecast condition" />
+                <FrameLayout android:layout_width="match_parent" android:layout_height="16dp">
+                    <ImageView android:id="@+id/aw_daily_high7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+                <FrameLayout android:layout_width="match_parent" android:layout_height="15dp">
+                    <ImageView android:id="@+id/aw_daily_low7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+                <FrameLayout android:layout_width="match_parent" android:layout_height="12dp">
+                    <ImageView android:id="@+id/aw_daily_rain7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+            </LinearLayout>
+        </LinearLayout>
+        <FrameLayout android:layout_width="match_parent" android:layout_height="14dp" android:layout_marginTop="3dp">
+            <ImageView android:id="@+id/aw_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="start|center_vertical" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+        </FrameLayout>
+    </LinearLayout>
+</FrameLayout>

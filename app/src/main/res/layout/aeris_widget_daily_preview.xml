@@ -1,0 +1,336 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@android:id/background"
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:background="@drawable/aw_background" android:clipToOutline="true">
+    <ImageView android:id="@+id/aw_surface" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:src="@drawable/aw_atmo_clear_light" android:scaleType="fitXY"
+        android:importantForAccessibility="no" android:clickable="false" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:padding="12dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="44dp"
+            android:orientation="horizontal" android:gravity="center_vertical">
+            <LinearLayout android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:orientation="vertical" android:gravity="center_vertical">
+                <TextView android:id="@+id/aw_city" style="@style/AerisWidgetBold"
+        android:layout_width="match_parent" android:layout_height="24dp" android:text="Dhaka"
+        android:textSize="20sp" android:maxLines="1" android:ellipsize="end"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="11sp"
+        android:autoSizeMaxTextSize="20sp" android:autoSizeStepGranularity="1sp"
+        android:gravity="center_vertical"  />
+                <TextView android:id="@+id/aw_daily_title" style="@style/AerisWidgetRegular"
+        android:layout_width="match_parent" android:layout_height="19dp" android:text="7-day outlook"
+        android:textSize="15sp" android:maxLines="1" android:ellipsize="end"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="10sp"
+        android:autoSizeMaxTextSize="15sp" android:autoSizeStepGranularity="1sp"
+        android:gravity="center_vertical"  />
+            </LinearLayout>
+            <ImageView android:id="@+id/aw_refresh" android:layout_width="44dp" android:layout_height="match_parent"
+        android:src="@drawable/aw_refresh" android:scaleType="fitCenter" android:paddingHorizontal="12dp" android:paddingVertical="7dp" android:contentDescription="Refresh weather" android:background="?android:attr/selectableItemBackgroundBorderless" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="18dp"
+            android:orientation="horizontal" android:gravity="center_vertical">
+            <LinearLayout android:layout_width="50dp" android:layout_height="match_parent" android:orientation="vertical" android:importantForAccessibility="no"  />
+            <LinearLayout android:layout_width="26dp" android:layout_height="match_parent" android:orientation="vertical" android:importantForAccessibility="no"  />
+            <TextView android:id="@+id/aw_daily_rain_label" style="@style/AerisWidgetRegular"
+        android:layout_width="38dp" android:layout_height="match_parent" android:text="Precip."
+        android:textSize="11sp" android:maxLines="1" android:ellipsize="end"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="9sp"
+        android:autoSizeMaxTextSize="11sp" android:autoSizeStepGranularity="1sp"
+        android:gravity="center"  />
+            <TextView android:id="@+id/aw_daily_low_label" style="@style/AerisWidgetRegular"
+        android:layout_width="34dp" android:layout_height="match_parent" android:text="Low"
+        android:textSize="11sp" android:maxLines="1" android:ellipsize="end"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="9sp"
+        android:autoSizeMaxTextSize="11sp" android:autoSizeStepGranularity="1sp"
+        android:gravity="end|center_vertical"  />
+            <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:orientation="vertical" android:importantForAccessibility="no" android:layout_weight="1" android:layout_marginHorizontal="6dp" />
+            <TextView android:id="@+id/aw_daily_high_label" style="@style/AerisWidgetRegular"
+        android:layout_width="34dp" android:layout_height="match_parent" android:text="High"
+        android:textSize="11sp" android:maxLines="1" android:ellipsize="end"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="9sp"
+        android:autoSizeMaxTextSize="11sp" android:autoSizeStepGranularity="1sp"
+        android:gravity="end|center_vertical"  />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="0dp"
+            android:layout_weight="1" android:orientation="vertical">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+                android:orientation="vertical">
+                <LinearLayout android:id="@+id/aw_daily_today" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+                    android:orientation="horizontal" android:gravity="center_vertical">
+                    <TextView android:id="@+id/aw_daily_day1" style="@style/AerisWidgetBold"
+        android:layout_width="50dp" android:layout_height="match_parent" android:text="Today"
+        android:textSize="14sp" android:maxLines="1" android:ellipsize="end"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="10sp"
+        android:autoSizeMaxTextSize="14sp" android:autoSizeStepGranularity="1sp"
+        android:gravity="center_vertical"  />
+                    <ImageView android:id="@+id/aw_daily_icon1" android:layout_width="26dp" android:layout_height="26dp"
+        android:src="@drawable/aw_sun" android:scaleType="fitCenter" android:contentDescription="Forecast condition" />
+                    <TextView android:id="@+id/aw_daily_rain1" style="@style/AerisWidgetRegular"
+        android:layout_width="38dp" android:layout_height="match_parent" android:text="10%"
+        android:textSize="13sp" android:maxLines="1" android:ellipsize="end"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="10sp"
+        android:autoSizeMaxTextSize="13sp" android:autoSizeStepGranularity="1sp"
+        android:gravity="center"  />
+                    <TextView android:id="@+id/aw_daily_low1" style="@style/AerisWidgetRegular"
+        android:layout_width="34dp" android:layout_height="match_parent" android:text="17°"
+        android:textSize="15sp" android:maxLines="1" android:ellipsize="end"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="10sp"
+        android:autoSizeMaxTextSize="15sp" android:autoSizeStepGranularity="1sp"
+        android:gravity="end|center_vertical"  />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="7dp"
+        android:layout_weight="1" android:layout_marginHorizontal="6dp"
+        android:orientation="horizontal" android:background="@drawable/aw_daily_track"
+        android:importantForAccessibility="no">
+        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:orientation="vertical" android:importantForAccessibility="no" android:layout_weight="0.1" /><LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:orientation="vertical" android:importantForAccessibility="no" android:layout_weight="0.7" android:background="@drawable/aw_daily_preview_range" /><LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:orientation="vertical" android:importantForAccessibility="no" android:layout_weight="0.2" />
+    </LinearLayout>
+                    <TextView android:id="@+id/aw_daily_high1" style="@style/AerisWidgetBold"
+        android:layout_width="34dp" android:layout_height="match_parent" android:text="24°"
+        android:textSize="15sp" android:maxLines="1" android:ellipsize="end"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="10sp"
+        android:autoSizeMaxTextSize="15sp" android:autoSizeStepGranularity="1sp"
+        android:gravity="end|center_vertical"  />
+                </LinearLayout>
+                <ImageView android:layout_width="match_parent" android:layout_height="1dp" android:background="#158799A4" android:importantForAccessibility="no" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+                android:orientation="vertical">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+                    android:orientation="horizontal" android:gravity="center_vertical">
+                    <TextView android:id="@+id/aw_daily_day2" style="@style/AerisWidgetRegular"
+        android:layout_width="50dp" android:layout_height="match_parent" android:text="Fri 1"
+        android:textSize="14sp" android:maxLines="1" android:ellipsize="end"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="10sp"
+        android:autoSizeMaxTextSize="14sp" android:autoSizeStepGranularity="1sp"
+        android:gravity="center_vertical"  />
+                    <ImageView android:id="@+id/aw_daily_icon2" android:layout_width="26dp" android:layout_height="26dp"
+        android:src="@drawable/aw_partly" android:scaleType="fitCenter" android:contentDescription="Forecast condition" />
+                    <TextView android:id="@+id/aw_daily_rain2" style="@style/AerisWidgetRegular"
+        android:layout_width="38dp" android:layout_height="match_parent" android:text="20%"
+        android:textSize="13sp" android:maxLines="1" android:ellipsize="end"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="10sp"
+        android:autoSizeMaxTextSize="13sp" android:autoSizeStepGranularity="1sp"
+        android:gravity="center"  />
+                    <TextView android:id="@+id/aw_daily_low2" style="@style/AerisWidgetRegular"
+        android:layout_width="34dp" android:layout_height="match_parent" android:text="16°"
+        android:textSize="15sp" android:maxLines="1" android:ellipsize="end"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="10sp"
+        android:autoSizeMaxTextSize="15sp" android:autoSizeStepGranularity="1sp"
+        android:gravity="end|center_vertical"  />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="7dp"
+        android:layout_weight="1" android:layout_marginHorizontal="6dp"
+        android:orientation="horizontal" android:background="@drawable/aw_daily_track"
+        android:importantForAccessibility="no">
+        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:orientation="vertical" android:importantForAccessibility="no" android:layout_weight="0.9" android:background="@drawable/aw_daily_preview_range" /><LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:orientation="vertical" android:importantForAccessibility="no" android:layout_weight="0.1" />
+    </LinearLayout>
+                    <TextView android:id="@+id/aw_daily_high2" style="@style/AerisWidgetBold"
+        android:layout_width="34dp" android:layout_height="match_parent" android:text="25°"
+        android:textSize="15sp" android:maxLines="1" android:ellipsize="end"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="10sp"
+        android:autoSizeMaxTextSize="15sp" android:autoSizeStepGranularity="1sp"
+        android:gravity="end|center_vertical"  />
+                </LinearLayout>
+                <ImageView android:layout_width="match_parent" android:layout_height="1dp" android:background="#158799A4" android:importantForAccessibility="no" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+                android:orientation="vertical">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+                    android:orientation="horizontal" android:gravity="center_vertical">
+                    <TextView android:id="@+id/aw_daily_day3" style="@style/AerisWidgetRegular"
+        android:layout_width="50dp" android:layout_height="match_parent" android:text="Sat 2"
+        android:textSize="14sp" android:maxLines="1" android:ellipsize="end"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="10sp"
+        android:autoSizeMaxTextSize="14sp" android:autoSizeStepGranularity="1sp"
+        android:gravity="center_vertical"  />
+                    <ImageView android:id="@+id/aw_daily_icon3" android:layout_width="26dp" android:layout_height="26dp"
+        android:src="@drawable/aw_partly" android:scaleType="fitCenter" android:contentDescription="Forecast condition" />
+                    <TextView android:id="@+id/aw_daily_rain3" style="@style/AerisWidgetRegular"
+        android:layout_width="38dp" android:layout_height="match_parent" android:text="15%"
+        android:textSize="13sp" android:maxLines="1" android:ellipsize="end"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="10sp"
+        android:autoSizeMaxTextSize="13sp" android:autoSizeStepGranularity="1sp"
+        android:gravity="center"  />
+                    <TextView android:id="@+id/aw_daily_low3" style="@style/AerisWidgetRegular"
+        android:layout_width="34dp" android:layout_height="match_parent" android:text="17°"
+        android:textSize="15sp" android:maxLines="1" android:ellipsize="end"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="10sp"
+        android:autoSizeMaxTextSize="15sp" android:autoSizeStepGranularity="1sp"
+        android:gravity="end|center_vertical"  />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="7dp"
+        android:layout_weight="1" android:layout_marginHorizontal="6dp"
+        android:orientation="horizontal" android:background="@drawable/aw_daily_track"
+        android:importantForAccessibility="no">
+        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:orientation="vertical" android:importantForAccessibility="no" android:layout_weight="0.1" /><LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:orientation="vertical" android:importantForAccessibility="no" android:layout_weight="0.9" android:background="@drawable/aw_daily_preview_range" />
+    </LinearLayout>
+                    <TextView android:id="@+id/aw_daily_high3" style="@style/AerisWidgetBold"
+        android:layout_width="34dp" android:layout_height="match_parent" android:text="26°"
+        android:textSize="15sp" android:maxLines="1" android:ellipsize="end"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="10sp"
+        android:autoSizeMaxTextSize="15sp" android:autoSizeStepGranularity="1sp"
+        android:gravity="end|center_vertical"  />
+                </LinearLayout>
+                <ImageView android:layout_width="match_parent" android:layout_height="1dp" android:background="#158799A4" android:importantForAccessibility="no" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+                android:orientation="vertical">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+                    android:orientation="horizontal" android:gravity="center_vertical">
+                    <TextView android:id="@+id/aw_daily_day4" style="@style/AerisWidgetRegular"
+        android:layout_width="50dp" android:layout_height="match_parent" android:text="Sun 3"
+        android:textSize="14sp" android:maxLines="1" android:ellipsize="end"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="10sp"
+        android:autoSizeMaxTextSize="14sp" android:autoSizeStepGranularity="1sp"
+        android:gravity="center_vertical"  />
+                    <ImageView android:id="@+id/aw_daily_icon4" android:layout_width="26dp" android:layout_height="26dp"
+        android:src="@drawable/aw_rain" android:scaleType="fitCenter" android:contentDescription="Forecast condition" />
+                    <TextView android:id="@+id/aw_daily_rain4" style="@style/AerisWidgetRegular"
+        android:layout_width="38dp" android:layout_height="match_parent" android:text="45%"
+        android:textSize="13sp" android:maxLines="1" android:ellipsize="end"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="10sp"
+        android:autoSizeMaxTextSize="13sp" android:autoSizeStepGranularity="1sp"
+        android:gravity="center"  />
+                    <TextView android:id="@+id/aw_daily_low4" style="@style/AerisWidgetRegular"
+        android:layout_width="34dp" android:layout_height="match_parent" android:text="18°"
+        android:textSize="15sp" android:maxLines="1" android:ellipsize="end"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="10sp"
+        android:autoSizeMaxTextSize="15sp" android:autoSizeStepGranularity="1sp"
+        android:gravity="end|center_vertical"  />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="7dp"
+        android:layout_weight="1" android:layout_marginHorizontal="6dp"
+        android:orientation="horizontal" android:background="@drawable/aw_daily_track"
+        android:importantForAccessibility="no">
+        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:orientation="vertical" android:importantForAccessibility="no" android:layout_weight="0.2" /><LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:orientation="vertical" android:importantForAccessibility="no" android:layout_weight="0.7" android:background="@drawable/aw_daily_preview_range" /><LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:orientation="vertical" android:importantForAccessibility="no" android:layout_weight="0.1" />
+    </LinearLayout>
+                    <TextView android:id="@+id/aw_daily_high4" style="@style/AerisWidgetBold"
+        android:layout_width="34dp" android:layout_height="match_parent" android:text="25°"
+        android:textSize="15sp" android:maxLines="1" android:ellipsize="end"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="10sp"
+        android:autoSizeMaxTextSize="15sp" android:autoSizeStepGranularity="1sp"
+        android:gravity="end|center_vertical"  />
+                </LinearLayout>
+                <ImageView android:layout_width="match_parent" android:layout_height="1dp" android:background="#158799A4" android:importantForAccessibility="no" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+                android:orientation="vertical">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+                    android:orientation="horizontal" android:gravity="center_vertical">
+                    <TextView android:id="@+id/aw_daily_day5" style="@style/AerisWidgetRegular"
+        android:layout_width="50dp" android:layout_height="match_parent" android:text="Mon 4"
+        android:textSize="14sp" android:maxLines="1" android:ellipsize="end"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="10sp"
+        android:autoSizeMaxTextSize="14sp" android:autoSizeStepGranularity="1sp"
+        android:gravity="center_vertical"  />
+                    <ImageView android:id="@+id/aw_daily_icon5" android:layout_width="26dp" android:layout_height="26dp"
+        android:src="@drawable/aw_cloud" android:scaleType="fitCenter" android:contentDescription="Forecast condition" />
+                    <TextView android:id="@+id/aw_daily_rain5" style="@style/AerisWidgetRegular"
+        android:layout_width="38dp" android:layout_height="match_parent" android:text="25%"
+        android:textSize="13sp" android:maxLines="1" android:ellipsize="end"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="10sp"
+        android:autoSizeMaxTextSize="13sp" android:autoSizeStepGranularity="1sp"
+        android:gravity="center"  />
+                    <TextView android:id="@+id/aw_daily_low5" style="@style/AerisWidgetRegular"
+        android:layout_width="34dp" android:layout_height="match_parent" android:text="18°"
+        android:textSize="15sp" android:maxLines="1" android:ellipsize="end"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="10sp"
+        android:autoSizeMaxTextSize="15sp" android:autoSizeStepGranularity="1sp"
+        android:gravity="end|center_vertical"  />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="7dp"
+        android:layout_weight="1" android:layout_marginHorizontal="6dp"
+        android:orientation="horizontal" android:background="@drawable/aw_daily_track"
+        android:importantForAccessibility="no">
+        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:orientation="vertical" android:importantForAccessibility="no" android:layout_weight="0.2" /><LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:orientation="vertical" android:importantForAccessibility="no" android:layout_weight="0.6" android:background="@drawable/aw_daily_preview_range" /><LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:orientation="vertical" android:importantForAccessibility="no" android:layout_weight="0.2" />
+    </LinearLayout>
+                    <TextView android:id="@+id/aw_daily_high5" style="@style/AerisWidgetBold"
+        android:layout_width="34dp" android:layout_height="match_parent" android:text="24°"
+        android:textSize="15sp" android:maxLines="1" android:ellipsize="end"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="10sp"
+        android:autoSizeMaxTextSize="15sp" android:autoSizeStepGranularity="1sp"
+        android:gravity="end|center_vertical"  />
+                </LinearLayout>
+                <ImageView android:layout_width="match_parent" android:layout_height="1dp" android:background="#158799A4" android:importantForAccessibility="no" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+                android:orientation="vertical">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+                    android:orientation="horizontal" android:gravity="center_vertical">
+                    <TextView android:id="@+id/aw_daily_day6" style="@style/AerisWidgetRegular"
+        android:layout_width="50dp" android:layout_height="match_parent" android:text="Tue 5"
+        android:textSize="14sp" android:maxLines="1" android:ellipsize="end"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="10sp"
+        android:autoSizeMaxTextSize="14sp" android:autoSizeStepGranularity="1sp"
+        android:gravity="center_vertical"  />
+                    <ImageView android:id="@+id/aw_daily_icon6" android:layout_width="26dp" android:layout_height="26dp"
+        android:src="@drawable/aw_partly" android:scaleType="fitCenter" android:contentDescription="Forecast condition" />
+                    <TextView android:id="@+id/aw_daily_rain6" style="@style/AerisWidgetRegular"
+        android:layout_width="38dp" android:layout_height="match_parent" android:text="15%"
+        android:textSize="13sp" android:maxLines="1" android:ellipsize="end"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="10sp"
+        android:autoSizeMaxTextSize="13sp" android:autoSizeStepGranularity="1sp"
+        android:gravity="center"  />
+                    <TextView android:id="@+id/aw_daily_low6" style="@style/AerisWidgetRegular"
+        android:layout_width="34dp" android:layout_height="match_parent" android:text="17°"
+        android:textSize="15sp" android:maxLines="1" android:ellipsize="end"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="10sp"
+        android:autoSizeMaxTextSize="15sp" android:autoSizeStepGranularity="1sp"
+        android:gravity="end|center_vertical"  />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="7dp"
+        android:layout_weight="1" android:layout_marginHorizontal="6dp"
+        android:orientation="horizontal" android:background="@drawable/aw_daily_track"
+        android:importantForAccessibility="no">
+        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:orientation="vertical" android:importantForAccessibility="no" android:layout_weight="0.1" /><LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:orientation="vertical" android:importantForAccessibility="no" android:layout_weight="0.8" android:background="@drawable/aw_daily_preview_range" /><LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:orientation="vertical" android:importantForAccessibility="no" android:layout_weight="0.1" />
+    </LinearLayout>
+                    <TextView android:id="@+id/aw_daily_high6" style="@style/AerisWidgetBold"
+        android:layout_width="34dp" android:layout_height="match_parent" android:text="25°"
+        android:textSize="15sp" android:maxLines="1" android:ellipsize="end"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="10sp"
+        android:autoSizeMaxTextSize="15sp" android:autoSizeStepGranularity="1sp"
+        android:gravity="end|center_vertical"  />
+                </LinearLayout>
+                <ImageView android:layout_width="match_parent" android:layout_height="1dp" android:background="#158799A4" android:importantForAccessibility="no" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+                android:orientation="vertical">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+                    android:orientation="horizontal" android:gravity="center_vertical">
+                    <TextView android:id="@+id/aw_daily_day7" style="@style/AerisWidgetRegular"
+        android:layout_width="50dp" android:layout_height="match_parent" android:text="Wed 6"
+        android:textSize="14sp" android:maxLines="1" android:ellipsize="end"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="10sp"
+        android:autoSizeMaxTextSize="14sp" android:autoSizeStepGranularity="1sp"
+        android:gravity="center_vertical"  />
+                    <ImageView android:id="@+id/aw_daily_icon7" android:layout_width="26dp" android:layout_height="26dp"
+        android:src="@drawable/aw_cloud" android:scaleType="fitCenter" android:contentDescription="Forecast condition" />
+                    <TextView android:id="@+id/aw_daily_rain7" style="@style/AerisWidgetRegular"
+        android:layout_width="38dp" android:layout_height="match_parent" android:text="20%"
+        android:textSize="13sp" android:maxLines="1" android:ellipsize="end"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="10sp"
+        android:autoSizeMaxTextSize="13sp" android:autoSizeStepGranularity="1sp"
+        android:gravity="center"  />
+                    <TextView android:id="@+id/aw_daily_low7" style="@style/AerisWidgetRegular"
+        android:layout_width="34dp" android:layout_height="match_parent" android:text="18°"
+        android:textSize="15sp" android:maxLines="1" android:ellipsize="end"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="10sp"
+        android:autoSizeMaxTextSize="15sp" android:autoSizeStepGranularity="1sp"
+        android:gravity="end|center_vertical"  />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="7dp"
+        android:layout_weight="1" android:layout_marginHorizontal="6dp"
+        android:orientation="horizontal" android:background="@drawable/aw_daily_track"
+        android:importantForAccessibility="no">
+        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:orientation="vertical" android:importantForAccessibility="no" android:layout_weight="0.2" /><LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:orientation="vertical" android:importantForAccessibility="no" android:layout_weight="0.8" android:background="@drawable/aw_daily_preview_range" />
+    </LinearLayout>
+                    <TextView android:id="@+id/aw_daily_high7" style="@style/AerisWidgetBold"
+        android:layout_width="34dp" android:layout_height="match_parent" android:text="26°"
+        android:textSize="15sp" android:maxLines="1" android:ellipsize="end"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="10sp"
+        android:autoSizeMaxTextSize="15sp" android:autoSizeStepGranularity="1sp"
+        android:gravity="end|center_vertical"  />
+                </LinearLayout>
+                
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:id="@+id/aw_status" style="@style/AerisWidgetRegular"
+        android:layout_width="match_parent" android:layout_height="16dp" android:text="Preview"
+        android:textSize="12sp" android:maxLines="1" android:ellipsize="end"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="10sp"
+        android:autoSizeMaxTextSize="12sp" android:autoSizeStepGranularity="1sp"
+        android:gravity="center_vertical" android:layout_marginTop="3dp" />
+    </LinearLayout>
+</FrameLayout>

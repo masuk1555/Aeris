@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='utf-8'?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@android:id/background" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/aw_background" android:clipToOutline="true">
+    <ImageView android:id="@+id/aw_surface" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/aw_atmo_clear_light" android:scaleType="fitXY" android:importantForAccessibility="no" android:clickable="false" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="10dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="32dp" android:orientation="horizontal" android:gravity="center_vertical">
+            <FrameLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+                <ImageView android:id="@+id/aw_city" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="start|center_vertical" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+            </FrameLayout>
+            <ImageView android:id="@+id/aw_refresh" android:layout_width="44dp" android:layout_height="match_parent" android:src="@drawable/aw_refresh" android:scaleType="fitCenter" android:paddingHorizontal="12dp" android:paddingVertical="7dp" android:contentDescription="Refresh weather" android:background="?android:attr/selectableItemBackgroundBorderless" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="vertical" android:importantForAccessibility="no" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="44dp" android:orientation="horizontal" android:gravity="center_vertical">
+            <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1.05" android:orientation="horizontal" android:gravity="center_vertical" android:paddingEnd="4dp">
+                <FrameLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+                    <ImageView android:id="@+id/aw_temp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="start|center_vertical" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+                <ImageView android:id="@+id/aw_condition" android:layout_width="30dp" android:layout_height="30dp" android:src="@drawable/aw_unavailable" android:scaleType="fitCenter" android:contentDescription="Current weather condition" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:gravity="center_vertical|end" android:paddingStart="4dp">
+                <FrameLayout android:layout_width="match_parent" android:layout_height="20dp">
+                    <ImageView android:id="@+id/aw_description" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="end|center_vertical" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+                <FrameLayout android:layout_width="match_parent" android:layout_height="18dp">
+                    <ImageView android:id="@+id/aw_range" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="end|center_vertical" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+            </LinearLayout>
+        </LinearLayout>
+        <ImageView android:id="@+id/aw_divider" android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="3dp" android:layout_marginBottom="3dp" android:background="#FFFFFFFF" android:backgroundTint="#28405B6B" android:importantForAccessibility="no" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:paddingHorizontal="1dp">
+                <FrameLayout android:layout_width="match_parent" android:layout_height="15dp">
+                    <ImageView android:id="@+id/aw_time1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+                <ImageView android:id="@+id/aw_icon1" android:layout_width="21dp" android:layout_height="21dp" android:src="@drawable/aw_unavailable" android:scaleType="fitCenter" android:contentDescription="Forecast condition" android:layout_marginTop="1dp" android:layout_marginBottom="1dp" />
+                <FrameLayout android:layout_width="match_parent" android:layout_height="16dp">
+                    <ImageView android:id="@+id/aw_hour1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:paddingHorizontal="1dp">
+                <FrameLayout android:layout_width="match_parent" android:layout_height="15dp">
+                    <ImageView android:id="@+id/aw_time2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+                <ImageView android:id="@+id/aw_icon2" android:layout_width="21dp" android:layout_height="21dp" android:src="@drawable/aw_unavailable" android:scaleType="fitCenter" android:contentDescription="Forecast condition" android:layout_marginTop="1dp" android:layout_marginBottom="1dp" />
+                <FrameLayout android:layout_width="match_parent" android:layout_height="16dp">
+                    <ImageView android:id="@+id/aw_hour2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:paddingHorizontal="1dp">
+                <FrameLayout android:layout_width="match_parent" android:layout_height="15dp">
+                    <ImageView android:id="@+id/aw_time3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+                <ImageView android:id="@+id/aw_icon3" android:layout_width="21dp" android:layout_height="21dp" android:src="@drawable/aw_unavailable" android:scaleType="fitCenter" android:contentDescription="Forecast condition" android:layout_marginTop="1dp" android:layout_marginBottom="1dp" />
+                <FrameLayout android:layout_width="match_parent" android:layout_height="16dp">
+                    <ImageView android:id="@+id/aw_hour3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:paddingHorizontal="1dp">
+                <FrameLayout android:layout_width="match_parent" android:layout_height="15dp">
+                    <ImageView android:id="@+id/aw_time4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+                <ImageView android:id="@+id/aw_icon4" android:layout_width="21dp" android:layout_height="21dp" android:src="@drawable/aw_unavailable" android:scaleType="fitCenter" android:contentDescription="Forecast condition" android:layout_marginTop="1dp" android:layout_marginBottom="1dp" />
+                <FrameLayout android:layout_width="match_parent" android:layout_height="16dp">
+                    <ImageView android:id="@+id/aw_hour4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+                </FrameLayout>
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="vertical" android:importantForAccessibility="no" />
+        <FrameLayout android:layout_width="match_parent" android:layout_height="16dp" android:layout_marginTop="3dp">
+            <ImageView android:id="@+id/aw_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="start|center_vertical" android:scaleType="centerInside" android:importantForAccessibility="yes" />
+        </FrameLayout>
+    </LinearLayout>
+</FrameLayout>

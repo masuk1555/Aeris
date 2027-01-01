@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="64dp" android:height="64dp"
+    android:viewportWidth="64" android:viewportHeight="64">
+    <!-- Derived from Aeris's original WeatherGlyph drawing, at a 64-unit viewport. -->
+    <path android:pathData="M17.28,34.56 C3.84,34.56 3.84,17.92 14.08,15.36 C16,4.48 33.92,1.92 41.6,16 C55.68,12.16 61.44,25.6 52.48,34.56 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="0" android:startY="4.48"
+                android:endX="0" android:endY="34.56"
+                android:startColor="#FFDAECF5" android:endColor="#FF84ACC1" />
+        </aapt:attr>
+    </path>
+    <path android:pathData="M34.56,30.72 L23.04,46.72 L32.64,46.72 L28.8,60.16 L44.8,41.6 L35.2,41.6 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="0" android:startY="0"
+                android:endX="0" android:endY="64"
+                android:startColor="#FFFFD990" android:endColor="#FFEFAE52" />
+        </aapt:attr>
+    </path>
+</vector>

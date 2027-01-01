@@ -1,0 +1,13 @@
+<!-- Original Aeris monogram, within the adaptive icon's central safe area. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <group android:pivotX="54" android:pivotY="54"
+        android:scaleX="0.85" android:scaleY="0.85">
+        <path android:strokeColor="#FFF1F6FC" android:strokeWidth="6.2"
+            android:strokeLineCap="round" android:strokeLineJoin="round"
+            android:pathData="M33,74 L54,28 L75,74 M39.5,60 Q50.8,57.9 66.3,54.5" />
+        <path android:fillColor="#FFF3D59C"
+            android:pathData="M74,29 L79,34 L74,39 L69,34 Z" />
+    </group>
+</vector>

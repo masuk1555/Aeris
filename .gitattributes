@@ -1,0 +1,14 @@
+# Match script platform requirements.
+gradlew text eol=lf
+gradlew.bat text eol=crlf
+gradle/wrapper/gradle-wrapper.properties text eol=lf
+
+# Preserve exact bytes for signed-bundle packaging hash checks and upstream licences.
+app/src/main/assets/** -text
+app/src/main/res/font/** -text
+third_party/** -text
+LICENSE -text
+
+*.otf -text
+*.jar -text
+*.zip -text

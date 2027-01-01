@@ -1,0 +1,18 @@
+<resources>
+    <string name="aeris_widget_daily_label">Aeris outlook</string>
+    <string name="aeris_widget_daily_description">Seven-day weather outlook</string>
+    <string name="aeris_widget_forecast_label">Aeris forecast</string>
+    <string name="aeris_widget_forecast_description">Full-width weather and upcoming hourly forecasts</string>
+    <string name="aeris_widget_label">Aeris weather</string>
+    <string name="aeris_widget_description">Current conditions and a resizable hourly outlook</string>
+    <style name="AerisWidgetRegular">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:textColor">#193747</item>
+    </style>
+    <style name="AerisWidgetBold">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:textColor">#193747</item>
+    </style>
+</resources>
