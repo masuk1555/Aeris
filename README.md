@@ -8,7 +8,7 @@ An atmospheric, ad-free Android weather app by [Stillflux](https://github.com/ma
 
 Android 14+ · [MIT Licence](LICENSE)
 
-[Privacy policy](https://masuk1555.github.io/Aeris/privacy/) · [Report an issue](https://github.com/masuk1555/Aeris/issues)
+[Privacy policy](https://masuk1555.github.io/Aeris/privacy/) · [Download APK](https://github.com/masuk1555/Aeris/releases/latest)
 
 </div>
 
@@ -59,9 +59,5 @@ The source code is available for independent inspection so anyone can review how
 The free hosted Open-Meteo API has separate non-commercial [terms and rate limits](https://open-meteo.com/en/terms).
 
 Aeris's original source is provided under the [MIT Licence](LICENSE). Third-party fonts, libraries and data retain their own licences; see the [third-party notices](THIRD_PARTY_NOTICES.md).
-
-## Support
-
-[Report a problem](https://github.com/masuk1555/Aeris/issues) or contact [Stillflux](mailto:sayedmasuk14@gmail.com). Please do not include personal locations or private logs in issue reports.
 
 Created by Sayed Masuk Ahmed · Stillflux.
