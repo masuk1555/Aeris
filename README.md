@@ -14,6 +14,21 @@ Android 14+ · [MIT Licence](LICENSE)
 
 Aeris brings an uncluttered weather experience to Android. See current conditions at a glance, explore the forecast and keep useful weather information on your home screen.
 
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/light-mode.webp" alt="Current weather in light mode" width="240"><br><sub>Light mode</sub></td>
+    <td align="center"><img src="docs/screenshots/dark-mode.webp" alt="Current weather in dark mode" width="240"><br><sub>Dark mode</sub></td>
+    <td align="center"><img src="docs/screenshots/forecast-trends.webp" alt="Hourly forecast and interactive temperature chart" width="240"><br><sub>Forecast trends</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/atmospheric-conditions.webp" alt="Air quality, wind, UV index and humidity" width="240"><br><sub>Atmospheric conditions</sub></td>
+    <td align="center"><img src="docs/screenshots/weekly-widget.webp" alt="Seven-day home-screen weather outlook widget" width="240"><br><sub>7-day outlook widget</sub></td>
+    <td align="center"><img src="docs/screenshots/hourly-widget.webp" alt="Current conditions and hourly home-screen forecast widget" width="240"><br><sub>Hourly forecast widget</sub></td>
+  </tr>
+</table>
+
 ## Features
 
 - Current conditions, hourly forecast and 10-day outlook.
